@@ -1,4 +1,3 @@
-import { PrismaClient } from "@prisma/client";
 
 // Mock environment variables for testing
 process.env.NODE_ENV = "test";
@@ -87,5 +86,8 @@ jest.mock("bcryptjs", () => ({
   hash: jest.fn(),
   compare: jest.fn(),
 }));
+
+// uuid ships ES modules only, which Jest does not load
+jest.mock("uuid", () => ({ v4: () => require("crypto").randomUUID() }));
 
 export { };

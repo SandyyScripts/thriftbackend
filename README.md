@@ -1,6 +1,6 @@
 # Thrift Backend – E-commerce API for Second-Hand & Vintage Clothing
 
-A modern, production-ready backend API for a thrift/vintage clothing e-commerce platform. Built with Express 5, TypeScript, and Prisma/PostgreSQL.
+A backend API for a thrift/vintage clothing e-commerce platform. Built with Express 5, TypeScript, and Prisma/PostgreSQL.
 
 ---
 
